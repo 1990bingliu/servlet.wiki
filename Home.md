@@ -26,4 +26,3 @@ cd /opt/apache-tomcat-7.0.96
 export CATALINA=/opt/apache-tomcat-7.0.96
 export CLASSPATH=$CATALINA/lib/servlet-api.jar:$CLASSPATH
 ```
-
