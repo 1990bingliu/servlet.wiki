@@ -15,6 +15,11 @@ http://mirror.bit.edu.cn/apache/tomcat/tomcat-7/v7.0.96/bin/apache-tomcat-7.0.96
 ```
 cd /opt/apache-tomcat-7.0.96
 ./bin/statup.sh
-``
+```
 
 测试,浏览器中输入`localhost:8080`
+
+3. 设置ClassPath
+
+
+
