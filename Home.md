@@ -19,7 +19,11 @@ cd /opt/apache-tomcat-7.0.96
 
 测试,浏览器中输入`localhost:8080`
 
-3. 设置ClassPath
+3. 设置CLASSPATH
+打开`~/.bashrc` 添加以下内容
 
-
+```
+export CATALINA=/opt/apache-tomcat-7.0.96
+export CLASSPATH=$CATALINA/lib/servlet-api.jar:$CLASSPATH
+```
 
